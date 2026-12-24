@@ -24,3 +24,18 @@ DISSTOOL — это компактная утилита для повседне�
 <img width="2880" height="1800" alt="screen_2_guard" src="https://github.com/user-attachments/assets/faaacb5e-93cb-4f99-9081-9c1b3f600335" />
 <img width="2880" height="1800" alt="screen_3_apps" src="https://github.com/user-attachments/assets/c62c1347-f3a5-4708-9006-02b4b6f62015" />
 <img width="2880" height="1800" alt="screen_4_system" src="https://github.com/user-attachments/assets/4ca871a0-0f82-48c4-8b3b-aebe9688653e" />
+
+Проверка безопасности и прозрачность
+
+Мы понимаем, что любая новая утилита без дорогой корпоративной EV-подписи может вызывать вопросы. Для полной прозрачности каждый официальный билд на странице Releases сопровождается:
+1. Контрольной суммой SHA-256 — вы всегда можете сверить хэш скачанного файла перед запуском через PowerShell:powershell
+Get-FileHash .\DISSTOOL.exe -Algorithm SHA256
+Используйте код с осторожностью.
+2. Прямой ссылкой на отчёт VirusTotal для конкретного файла релиза.
+3. Загрузкой строго с официального GitHub — не скачивайте DISSTOOL.exe с посторонних форумов или файлообменников.
+
+Системные требования
+
+• ОС: Windows 10 (1809+) или Windows 11 (x64)
+• Компоненты: Microsoft Edge WebView2 Runtime (установлен по умолчанию в Windows 10/11)
+• Права: Для смены DNS и системной диагностики рекомендуется запуск от имени администратора.
