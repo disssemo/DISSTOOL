@@ -21,9 +21,9 @@ DISSTOOL — это компактная утилита для повседне�
 • Настройка Windows
 	• Каталог проверенного софта (браузеры, связь, игровые лаунчеры, утилиты) для быстрой установки после переустановки Windows без поиска по сторонним сайтам.
 <img width="700" height="450" alt="screen_1_network" src="https://github.com/user-attachments/assets/d6476399-bc6e-4026-9a9c-269dc8ab8280" />
-<img width="2880" height="1800" alt="screen_2_guard" src="https://github.com/user-attachments/assets/faaacb5e-93cb-4f99-9081-9c1b3f600335" />
-<img width="2880" height="1800" alt="screen_3_apps" src="https://github.com/user-attachments/assets/c62c1347-f3a5-4708-9006-02b4b6f62015" />
-<img width="2880" height="1800" alt="screen_4_system" src="https://github.com/user-attachments/assets/4ca871a0-0f82-48c4-8b3b-aebe9688653e" />
+<img width="700" height="450" alt="screen_2_guard" src="https://github.com/user-attachments/assets/faaacb5e-93cb-4f99-9081-9c1b3f600335" />
+<img width="700" height="450" alt="screen_3_apps" src="https://github.com/user-attachments/assets/c62c1347-f3a5-4708-9006-02b4b6f62015" />
+<img width="700" height="450" alt="screen_4_system" src="https://github.com/user-attachments/assets/4ca871a0-0f82-48c4-8b3b-aebe9688653e" />
 
 Проверка безопасности и прозрачность
 
